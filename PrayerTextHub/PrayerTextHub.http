@@ -1,0 +1,6 @@
+@PrayerTextHub_HostAddress = http://localhost:5092
+
+GET {{PrayerTextHub_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
